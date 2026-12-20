@@ -7,9 +7,9 @@
 
 ![alt text](https://raw.githubusercontent.com/WSTxda/QP-Gallery-Releases/master/Images/Banner.svg)
 
-基於 QP Gallery 的非官方修改版本，保留原有介面與輕量、快速、離線優先的使用體驗，並加入功能與修復。最低需求為 Android 8.0（API 26）。本頁依 **10.4.0** 整理；可下載版本請以 [Releases](https://github.com/hstonc/QP-Gallery-Releases-Mod/releases) 為準。
+基於 QP Gallery 的非官方修改版本，保留原有介面與輕量、快速、離線優先的使用體驗，並加入功能與修復。最低需求為 Android 8.0（API 26）。
 
-An unofficial modification of QP Gallery, preserving its existing interface and lightweight, fast, offline-first experience while adding features and fixes. Requires Android 8.0 (API 26) or later. This page describes **10.4.0**; check [Releases](https://github.com/hstonc/QP-Gallery-Releases-Mod/releases) for available downloads.
+An unofficial modification of QP Gallery, preserving its existing interface and lightweight, fast, offline-first experience while adding features and fixes. Requires Android 8.0 (API 26) or later. 
 
 <details>
   <summary>Screenshots</summary>
